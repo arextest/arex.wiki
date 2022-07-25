@@ -1,4 +1,3 @@
-Welcome to the arex wiki!
 # <img src="https://avatars.githubusercontent.com/u/103105168?s=200&v=4" alt="Arex Icon" width="27" height=""/>AREX
 
 ## 1. What is AREX?
@@ -36,17 +35,17 @@ Welcome to the arex wiki!
     A-->I[Front-End]
     
   ```
+* [Front-End](https://github.com/arextest/arex) is a visual web site that provide entry to all operations in your **AREX**. 
+ 
+  There is a sample image for you to preview as follows:
+  
+  ![Report Details](https://github.com/arextest/arex-front-end/raw/main/documents/screenshots/report-detail.png)
 * [Configuration Service](https://github.com/arextest/arex-config) is a sets of configuration APIs for the
   recording and replaying functions.
   
   For example, 
   what is the frequency and period of recording, and which operations need to be recorded,
   and which use cases can be replayed, etc.
-* [Front-End](https://github.com/arextest/arex) is a visual web site that provide entry to all operations in your **AREX**. 
- 
-  There is a sample image for you to preview as follows:
-  
-  ![Report Details](https://github.com/arextest/arex-front-end/raw/main/documents/screenshots/report-detail.png)
 * [Schedule Service](https://github.com/arextest/arex-replay-schedule) is a set of schedule APIs 
   that provide replay send and  retrieve all responses for comparison.
 * [Agent Hook Service](https://github.com/arextest/arex-agent-java) is a basic component that
