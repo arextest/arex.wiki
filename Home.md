@@ -25,7 +25,7 @@
 ## 3. What modules does AREX consist of?
 
   There is a basic chart that looks like this:
-  ```mermaid
+```mermaid
   graph TD;
     A[AREX]-->B[Configuration Service];
     A-->C[Schedule Service];
@@ -33,8 +33,7 @@
     A-->E[Replay Report Service];    
     A-->H[Storage Service];
     A-->I[Front-End]
-    
-  ```
+```
 * [Front-End](https://github.com/arextest/arex) is a visual web site that provide entry to all operations in your **AREX**. 
  
   There is a sample image for you to preview as follows:
